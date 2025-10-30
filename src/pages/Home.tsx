@@ -145,15 +145,15 @@ const Home: React.FC = () => {
         <Container>
           <Row>
             <Col className="text-center" data-aos="fade-up">
-              <h2 className="mb-4">Ready to Experience Premium Quality?</h2>
+              <h2 className="mb-4">Where Quality Meets Trust?</h2>
               <p className="lead mb-4">
-                Join thousands of satisfied customers who trust us for their textile needs
+                Join thousands of happy customers who choose us for value, comfort, and reliability.
               </p>
               <Link to="/contact" className="btn-custom me-3">
-                Get in Touch
+                Connect Now
               </Link>
               <Link to="/offers" className="btn-custom">
-                View Offers
+                Explore Offers
               </Link>
             </Col>
           </Row>

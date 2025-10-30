@@ -47,13 +47,6 @@ const CustomNavbar: React.FC = () => {
             >
               About
             </Nav.Link>
-            <Nav.Link 
-              as={Link} 
-              to="/gallery"
-              className={location.pathname === '/gallery' ? 'active' : ''}
-            >
-              Gallery
-            </Nav.Link>
             
             <NavDropdown title="Collections" id="collections-dropdown">
               <NavDropdown.Item as={Link} to="/collections/sarees">
