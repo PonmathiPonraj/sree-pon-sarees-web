@@ -1,7 +1,7 @@
 import React from 'react';
 import { Container, Row, Col, Card } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
-import { Sparkles, Award, Users, Truck } from 'lucide-react';
+import { Sparkles, ShieldCheck, Package, Users, Truck } from 'lucide-react';
 
 const Home: React.FC = () => {
   const features = [
@@ -11,14 +11,14 @@ const Home: React.FC = () => {
       description: "Handpicked fabrics and materials for superior quality and comfort"
     },
     {
-      icon: <Award size={40} />,
+      icon: <ShieldCheck size={40} />,
       title: "Secure Shopping",
       description: "100% secure payment processing and buyer protection guarantee"
     },
     {
-      icon: <Users size={40} />,
+      icon: <Package size={40} />,
       title: "Exclusive Collections",
-      description: "Carefully curated sarees and apparel that bring together the finest designs from trusted sources"
+      description: "Finely curated sarees and apparel from trusted sources."
     },
     {
       icon: <Truck size={40} />,
