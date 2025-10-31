@@ -3,62 +3,72 @@ import { Container } from 'react-bootstrap';
 
 const TermsOfService: React.FC = () => {
   return (
-    <section className="section-padding">
-      <Container>
-        <h1 className="mb-4">Terms of Service</h1>
-        <div className="legal-content">
-          <h2>1. Acceptance of Terms</h2>
+    <section className="py-5 mt-5">
+      <Container className="py-4">
+        <h1 className="text-center mb-4 pb-2 border-bottom">Terms of Service</h1>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">1. Acceptance of Terms</h2>
           <p>
-            By accessing and using the Sree Pon Sarees website, you accept and agree to be bound by these Terms of Service.
-            If you do not agree to these terms, please do not use our website.
+            By accessing or using the Sree Pon Sarees website, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service. If you do not agree with any part of these terms, you must refrain from using our website or services.
           </p>
 
-          <h2>2. Products and Services</h2>
+        </div>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">2. Products and Services</h2>
           <p>
-            We make every effort to display our products as accurately as possible. However, we cannot guarantee that your
-            device's display of any color will be accurate.
+            We strive to present all products, descriptions, and images as accurately as possible. However, variations may occur due to differences in device displays or lighting conditions, and we cannot guarantee complete color accuracy.
           </p>
 
-          <h2>3. Pricing and Payment</h2>
+        </div>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">3. Pricing and Payment</h2>
           <p>
-            All prices are in Indian Rupees (₹). We reserve the right to change prices at any time without notice.
-            Payment must be made at the time of purchase.
+            All product prices are listed in Indian Rupees (₹) and are subject to change without prior notice. Full payment must be completed at the time of purchase. We reserve the right to modify pricing, apply discounts, or update payment terms at our discretion.
           </p>
 
-          <h2>4. Order Acceptance and Cancellation</h2>
+        </div>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">4. Order Confirmation and Cancellation</h2>
           <p>
-            We reserve the right to refuse or cancel any order for any reason, including limitations on quantities
-            available for purchase, inaccuracies, or errors in product or pricing information.
+            All orders are subject to acceptance and availability. Sree Pon Sarees reserves the right to cancel or refuse any order at any time for reasons including, but not limited to, stock unavailability, inaccuracies in product details, or pricing errors. If your order is canceled after payment, a full refund will be issued to the original payment method.
           </p>
 
-          <h2>5. Intellectual Property</h2>
+        </div>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">5. Intellectual Property</h2>
           <p>
-            All content included on this site, such as text, graphics, logos, images, and software, is the property of
-            Sree Pon Sarees and protected by copyright laws.
+            All content on this website — including but not limited to text, images, graphics, logos, product designs, and software — is the exclusive property of Sree Pon Sarees and is protected under applicable copyright and intellectual property laws. Unauthorized use, reproduction, or distribution of this content is strictly prohibited.
           </p>
 
-          <h2>6. Limitation of Liability</h2>
+        </div>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">6. Limitation of Liability</h2>
           <p>
-            Sree Pon Sarees shall not be liable for any direct, indirect, incidental, or consequential damages resulting
-            from the use or inability to use our products or services.
+            Sree Pon Sarees is not responsible for any direct, indirect, incidental, or consequential damages arising from your use of our website, products, or services. All purchases are made at your own discretion and risk, and we make no warranties beyond those expressly stated.
           </p>
 
-          <h2>7. Governing Law</h2>
+        </div>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">7. Governing Law</h2>
           <p>
-            These Terms of Service and any separate agreements shall be governed by and construed in accordance with the
-            laws of India.
+            These Terms of Service and any disputes arising under them shall be governed by and interpreted in accordance with the laws of India. Any legal proceedings will be subject to the exclusive jurisdiction of the courts located in Tamil Nadu, India.
           </p>
 
-          <h2>8. Contact Information</h2>
-          <p>
-            Questions about the Terms of Service should be sent to us at:
-            <br />
-            Email: sreeponsarees2011@gmail.com
-            <br />
-            Phone: +91 90805 45394
+        </div>
+        <div className="mb-5">
+          <h2 className="h3 mb-3">8. Contact Information</h2>
+          <p className="mb-4">
+            For any clarifications or inquiries about our Terms of Service, feel free to reach out to us at:
           </p>
-
-          <p className="mt-4">Last Updated: October 30, 2025</p>
+          <div className="bg-light p-2 px-3 rounded-3 d-inline-block">
+            <div className="mb-1">
+              <strong>Email:</strong> <a href="mailto:sreeponsarees2011@gmail.com" className="text-decoration-none">sreeponsarees2011@gmail.com</a>
+            </div>
+            <div>
+              <strong>Phone:</strong> <a href="tel:+919080545394" className="text-decoration-none">+91 90805 45394</a>
+            </div>
+          </div>
+          <p className="text-muted text-center fst-italic mt-5">Last Updated: October 30, 2025</p>
         </div>
       </Container>
     </section>
