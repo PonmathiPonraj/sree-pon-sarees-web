@@ -26,7 +26,7 @@ const About: React.FC = () => {
             <Col lg={8} className="mx-auto text-center">
               <h1 className="display-4 mb-4" data-aos="fade-up">Our Story</h1>
               <p className="lead" data-aos="fade-up" data-aos-delay="100">
-                A legacy of excellence in textile craftsmanship spanning over two decades
+                A proud legacy of fine textile artistry, perfected through two decades of dedication and craftsmanship.
               </p>
             </Col>
           </Row>
@@ -38,21 +38,15 @@ const About: React.FC = () => {
         <Container>
           <Row className="align-items-center mb-5">
             <Col lg={6} data-aos="fade-right">
-              <h2 className="mb-4">Crafting Excellence Since 1999</h2>
-              <p className="lead mb-4">
-                At Sree Pon Sarees, we believe that every thread tells a story. Founded with a 
-                passion for quality and craftsmanship, we have been serving customers worldwide 
-                with premium textiles and garments.
+              <h2 className="mb-4">Crafting Excellence Since 2011</h2>
+              <p className="mb-4 text-justify">
+                We began our journey in 2011 by manufacturing and selling petticoats (inskirts) and nighties, sourcing them from the manufacturing hub in Pandra and selling at a small profit. Within a few years, we expanded to include sarees, men's wear, and other collections, growing from a small home-based business into a trusted medium-scale enterprise.
               </p>
-              <p className="mb-4">
-                Our journey began in a small workshop with a vision to create textiles that 
-                combine traditional techniques with modern design sensibilities. Today, we're 
-                proud to be a trusted name in the textile industry, serving customers across 
-                the globe.
+              <p className="mb-4 text-justify">
+                By our sixth year, we had set up a proper shop with tax registration and GST. Even today, we proudly operate from our own home, offering high-quality and affordable products for both men and women while maintaining a personal, community-focused approach.
               </p>
-              <p>
-                Every piece that leaves our facility is a testament to our commitment to quality, 
-                sustainability, and customer satisfaction.
+              <p className="mb-4 text-justify">
+                We source our products directly from manufacturing centers and reputed wholesalers to ensure the best value and quality. During festivals, we offer special discounts, and throughout the year, our loyal customers enjoy exclusive offers. We also take pride in supporting underprivileged people by sharing a portion of our earnings with those in need.
               </p>
             </Col>
             <Col lg={6} data-aos="fade-left">
@@ -102,35 +96,31 @@ const About: React.FC = () => {
       </section>
 
       {/* Mission & Vision */}
-      <section className="section-padding">
+      <section className="py-4">
         <Container>
-          <Row>
-            <Col lg={6} className="mb-5">
-              <Card className="card-custom h-100" data-aos="fade-up">
-                <Card.Body className="p-5 text-center">
-                  <div className="mb-4" style={{ color: 'var(--primary-burgundy)' }}>
-                    <Award size={50} />
+          <Row className="g-4">
+            <Col lg={6}>
+              <Card className="h-100 border-0 shadow-sm" data-aos="fade-up">
+                <Card.Body className="p-4 text-center">
+                  <div className="mb-3" style={{ color: 'var(--primary-burgundy)' }}>
+                    <Award size={40} />
                   </div>
-                  <h3 className="mb-3">Our Mission</h3>
-                  <p>
-                    To provide exceptional quality textiles and garments that exceed 
-                    customer expectations while maintaining sustainable and ethical 
-                    practices throughout our supply chain.
+                  <h4 className="mb-3">Our Mission</h4>
+                  <p className="mb-0">
+                    To offer a wide range of quality garments at fair prices, sourced from trusted manufacturers and wholesalers. We focus on customer satisfaction through comfort, personal service, and integrity, while supporting our community and helping those in need.
                   </p>
                 </Card.Body>
               </Card>
             </Col>
             <Col lg={6}>
-              <Card className="card-custom h-100" data-aos="fade-up" data-aos-delay="100">
-                <Card.Body className="p-5 text-center">
-                  <div className="mb-4" style={{ color: 'var(--primary-teal)' }}>
-                    <Globe size={50} />
+              <Card className="h-100 border-0 shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                <Card.Body className="p-4 text-center">
+                  <div className="mb-3" style={{ color: 'var(--primary-teal)' }}>
+                    <Globe size={40} />
                   </div>
-                  <h3 className="mb-3">Our Vision</h3>
-                  <p>
-                    To be the global leader in textile innovation, known for our 
-                    commitment to quality, sustainability, and customer satisfaction, 
-                    while preserving traditional craftsmanship for future generations.
+                  <h4 className="mb-3">Our Vision</h4>
+                  <p className="mb-0">
+                    To be a trusted family-owned business that offers high-quality, affordable clothing for men and women — blending traditional style with modern comfort, and creating lasting relationships with every customer we serve.
                   </p>
                 </Card.Body>
               </Card>

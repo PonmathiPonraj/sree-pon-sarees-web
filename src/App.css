@@ -395,6 +395,12 @@ html {
   to { transform: rotate(360deg); }
 }
 
+/* Ensure text-justify works properly */
+.text-justify {
+  text-align: justify !important;
+  text-justify: inter-word !important;
+}
+
 /* Blog Cards */
 .blog-card {
   transition: all 0.3s ease;
